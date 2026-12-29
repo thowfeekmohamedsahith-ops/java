@@ -15,7 +15,7 @@ Scanner is = new Scanner (System.in);
         System.out.println("Your age is : " + age);
         System.out.println("Your salary is : " + salary);
 
-        is.close();
+       
         
     }
 
